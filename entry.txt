@@ -1,0 +1,1 @@
+I ran DROP DATABASE prod; because the backup file was called final_FINAL_v2_really_final.sql, and I assumed anything that confident about itself could survive anything.
