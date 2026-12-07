@@ -2,7 +2,7 @@
 
 import os
 
-EXCUSE = "I ran DROP DATABASE prod; because the backup file was called final_FINAL_v2_really_final.sql, and I assumed anything that confident about itself could survive anything."
+EXCUSE = "I shipped it straight to prod — staging never had enough users to break it for me first."
 
 if not 1 <= len(EXCUSE) <= 280 or not EXCUSE.strip():
     raise SystemExit("excuse must be 1-280 non-blank characters")
